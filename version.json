@@ -1,1 +1,1 @@
-{"versionCode":8,"versionName":"1.6.0","apkUrl":"https://raw.githubusercontent.com/CFY1768480/model-keys-app/main/model-keys-v1.6.0.apk","notes":"新增液态玻璃控制中心页；新建对话不中断上一个生成；HTML 预览按钮修复；显示模型思考过程。"}
+{"versionCode":9,"versionName":"1.7.0","apkUrl":"https://raw.githubusercontent.com/CFY1768480/model-keys-app/main/model-keys-v1.7.0.apk","notes":"全界面液态玻璃，修复闪烁和断连，切后台生成不中断。"}
